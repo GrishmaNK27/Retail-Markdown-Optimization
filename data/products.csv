@@ -1,0 +1,61 @@
+sku_id,sku_name,category,base_price,unit_cost,base_weekly_demand,true_elasticity
+SKU_001,Winter Coat #01,Winter Coats,135.99,60.53,6.71,-2.11
+SKU_002,Winter Coat #02,Winter Coats,120.99,44.23,7.84,-2.38
+SKU_003,Winter Coat #03,Winter Coats,151.99,63.96,8.27,-2.39
+SKU_004,Winter Coat #04,Winter Coats,167.99,62.36,4.97,-2.33
+SKU_005,Winter Coat #05,Winter Coats,130.99,52.72,5.42,-2.23
+SKU_006,Winter Coat #06,Winter Coats,152.99,55.68,5.74,-2.28
+SKU_007,Winter Coat #07,Winter Coats,141.99,60.85,6.36,-2.32
+SKU_008,Winter Coat #08,Winter Coats,150.99,53.55,4.92,-2.16
+SKU_009,Winter Coat #09,Winter Coats,114.99,51.16,7.6,-2.01
+SKU_010,Winter Coat #10,Winter Coats,130.99,47.13,6.05,-2.13
+SKU_011,Winter Coat #11,Winter Coats,118.99,47.54,8.02,-2.39
+SKU_012,Winter Coat #12,Winter Coats,127.99,53.28,6.38,-2.28
+SKU_013,Winter Coat #13,Winter Coats,147.99,54.53,7.46,-2.01
+SKU_014,Winter Coat #14,Winter Coats,175.99,77.34,8.07,-2.16
+SKU_015,Winter Coat #15,Winter Coats,115.99,42.87,5.57,-2.38
+SKU_016,Sweater #16,Sweaters,70.99,26.77,8.55,-1.37
+SKU_017,Sweater #17,Sweaters,65.99,26.68,11.35,-1.64
+SKU_018,Sweater #18,Sweaters,57.99,26.02,7.55,-1.39
+SKU_019,Sweater #19,Sweaters,54.99,23.73,10.89,-1.42
+SKU_020,Sweater #20,Sweaters,85.99,30.73,7.03,-1.56
+SKU_021,Sweater #21,Sweaters,89.99,37.11,6.7,-1.57
+SKU_022,Sweater #22,Sweaters,66.99,25.62,10.32,-1.41
+SKU_023,Sweater #23,Sweaters,89.99,35.75,10.79,-1.65
+SKU_024,Sweater #24,Sweaters,84.99,34.52,9.41,-1.39
+SKU_025,Sweater #25,Sweaters,75.99,29.85,6.98,-1.69
+SKU_026,Sweater #26,Sweaters,55.99,23.16,9.5,-1.57
+SKU_027,Sweater #27,Sweaters,90.99,34.11,11.06,-1.54
+SKU_028,Sweater #28,Sweaters,63.99,22.89,7.32,-1.58
+SKU_029,Sweater #29,Sweaters,91.99,39.63,11.79,-1.45
+SKU_030,Sweater #30,Sweaters,86.99,32.07,9.7,-1.34
+SKU_031,Denim #31,Denim & Trousers,100.99,44.4,6.22,-1.87
+SKU_032,Denim #32,Denim & Trousers,74.99,29.45,10.42,-1.67
+SKU_033,Denim #33,Denim & Trousers,64.99,26.07,6.84,-1.83
+SKU_034,Denim #34,Denim & Trousers,69.99,26.86,7.41,-1.62
+SKU_035,Denim #35,Denim & Trousers,87.99,36.98,11.04,-1.85
+SKU_036,Denim #36,Denim & Trousers,107.99,40.52,7.28,-1.8
+SKU_037,Denim #37,Denim & Trousers,77.99,27.58,8.42,-1.76
+SKU_038,Denim #38,Denim & Trousers,66.99,25.31,6.94,-1.64
+SKU_039,Denim #39,Denim & Trousers,71.99,28.72,6.96,-1.61
+SKU_040,Denim #40,Denim & Trousers,94.99,40.48,9.68,-1.9
+SKU_041,Denim #41,Denim & Trousers,81.99,33.88,8.6,-1.75
+SKU_042,Denim #42,Denim & Trousers,68.99,29.91,6.64,-1.87
+SKU_043,Denim #43,Denim & Trousers,66.99,27.4,5.69,-1.73
+SKU_044,Denim #44,Denim & Trousers,87.99,32.79,6.58,-1.74
+SKU_045,Denim #45,Denim & Trousers,95.99,37.31,6.37,-1.63
+SKU_046,Scarf/Glove #46,Scarves & Gloves,31.99,11.56,15.77,-0.73
+SKU_047,Scarf/Glove #47,Scarves & Gloves,29.99,12.48,13.06,-0.77
+SKU_048,Scarf/Glove #48,Scarves & Gloves,35.99,13.47,15.94,-1.06
+SKU_049,Scarf/Glove #49,Scarves & Gloves,42.99,17.77,11.33,-0.96
+SKU_050,Scarf/Glove #50,Scarves & Gloves,39.99,17.58,14.95,-0.75
+SKU_051,Scarf/Glove #51,Scarves & Gloves,37.99,13.62,15.95,-1.04
+SKU_052,Scarf/Glove #52,Scarves & Gloves,36.99,12.98,13.97,-1.06
+SKU_053,Scarf/Glove #53,Scarves & Gloves,24.99,9.15,14.21,-0.88
+SKU_054,Scarf/Glove #54,Scarves & Gloves,37.99,14.15,10.39,-0.82
+SKU_055,Scarf/Glove #55,Scarves & Gloves,31.99,13.58,15.53,-0.84
+SKU_056,Scarf/Glove #56,Scarves & Gloves,37.99,15.46,11.49,-1.06
+SKU_057,Scarf/Glove #57,Scarves & Gloves,29.99,11.23,11.7,-0.71
+SKU_058,Scarf/Glove #58,Scarves & Gloves,42.99,17.76,12.62,-0.78
+SKU_059,Scarf/Glove #59,Scarves & Gloves,36.99,14.77,14.47,-1.02
+SKU_060,Scarf/Glove #60,Scarves & Gloves,30.99,10.92,9.89,-0.84

@@ -1,0 +1,5 @@
+store_cluster_id,cluster_name,demand_multiplier
+C1,Metro Flagship,1.35
+C2,Suburban Mall,1.0
+C3,Tier-2 Urban,0.8
+C4,Outlet Value,1.15
